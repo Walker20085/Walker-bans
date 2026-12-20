@@ -1,0 +1,12 @@
+{
+  "maintenance": false,
+  "kickMessage": "تم طردك من سكربت WALK بسبب التخريب.",
+  "bannerText": "Anti-AFK: Active | WALK",
+  "destroyScript": false,
+  "resetTimer": false,
+  "hideUi": false,
+  "bannedIds": [
+    123456789,
+    987654321
+  ]
+}
