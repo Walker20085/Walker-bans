@@ -1,15 +1,7 @@
 {
-  "version": 1,
-  "broadcast": {
-    "id": "msg-001",
-    "title": "تنبيه WALK HUB",
-    "text": "رسالة لكل مشغلي السكربت",
-    "targetUserIds": []
-  },
-  "scriptKicks": {
-    "123456789": "تم طردك من السكربت مؤقتاً"
-  },
-  "scriptBans": {
-    "987654321": "تم حظرك من استخدام WALK HUB"
-  }
+  "broadcast": "",
+  "messages": {},
+  "kicks": [],
+  "bans": [],
+  "poll_seconds": 8
 }
